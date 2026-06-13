@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padhai Vala — Learn Skills That Actually Matter</title>
+  <meta name="description" content="Padhai Vala is a modern online learning platform offering project-based courses in design, development, data, and business — taught by industry experts." />
+  <meta name="theme-color" content="#16a34a" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Padhai Vala — Learn Skills That Actually Matter" />
+  <meta property="og:description" content="Project-based online courses taught by industry experts. Learn at your pace, build a portfolio, get certified." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2316a34a'/><text x='50' y='70' font-size='62' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>P</text></svg>" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand"><span class="brand__mark">P</span> Padhai<span class="text-grad">Vala</span></a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <a href="courses.html" class="btn btn-primary nav__cta-desktop">Get Started</a>
+        <button class="icon-btn nav__burger" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg"><span class="blob blob--1"></span><span class="blob blob--2"></span><span class="blob blob--3"></span></div>
+      <div class="container hero__grid">
+        <div class="hero__copy reveal in">
+          <span class="eyebrow">🚀 New cohort starts every Monday</span>
+          <h1 class="hero__title mt-1">Learn skills that <span class="text-grad">actually matter.</span></h1>
+          <p class="lead">Master in-demand skills with project-based courses in design, development, data, and business — taught by people who build for a living. Learn at your pace, build a real portfolio, and get certified.</p>
+          <div class="hero__cta">
+            <a href="courses.html" class="btn btn-primary btn-lg">Explore Courses
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#how" class="btn btn-ghost btn-lg">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              How it works
+            </a>
+          </div>
+          <div class="hero__meta">
+            <div class="avatars" aria-hidden="true"><span>A</span><span>M</span><span>J</span><span>K</span><span>+</span></div>
+            <div>
+              <div class="stars">★★★★★</div>
+              <small class="muted"><b style="color:var(--text)">50,000+</b> learners worldwide</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal in">
+          <div class="float-badge float-badge--tl">
+            <span class="dot" style="background:var(--green-500)">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>
+            </span> Certificate earned
+          </div>
+          <div class="glass-card">
+            <div class="flex ai-center" style="justify-content:space-between; margin-bottom:.6rem">
+              <b>Your learning path</b><small class="muted">68% complete</small>
+            </div>
+            <div class="course-mini">
+              <span class="course-mini__icon tint-indigo">🎨</span>
+              <div style="flex:1">
+                <b>UI/UX Design Fundamentals</b>
+                <div class="course-mini__bar"><i style="width:92%"></i></div>
+              </div>
+            </div>
+            <div class="course-mini">
+              <span class="course-mini__icon tint-cyan">💻</span>
+              <div style="flex:1">
+                <b>Full-Stack Web Development</b>
+                <div class="course-mini__bar"><i style="width:64%"></i></div>
+              </div>
+            </div>
+            <div class="course-mini">
+              <span class="course-mini__icon tint-pink">📊</span>
+              <div style="flex:1">
+                <b>Data Analytics with Python</b>
+                <div class="course-mini__bar"><i style="width:38%"></i></div>
+              </div>
+            </div>
+          </div>
+          <div class="float-badge float-badge--br">
+            <span class="dot" style="background:var(--brand-600)">🔥</span> 12-day streak
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOGO MARQUEE ============ -->
+    <section class="section" style="padding-block:2.5rem">
+      <div class="container">
+        <p class="center muted" style="margin-bottom:1.4rem; font-weight:600; letter-spacing:.05em">Our graduates now work at</p>
+        <div class="marquee">
+          <div class="marquee__track">
+            <span>Google</span><span>Microsoft</span><span>Spotify</span><span>Airbnb</span><span>Stripe</span><span>Figma</span><span>Netflix</span><span>Amazon</span>
+            <span>Google</span><span>Microsoft</span><span>Spotify</span><span>Airbnb</span><span>Stripe</span><span>Figma</span><span>Netflix</span><span>Amazon</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="stats">
+          <div class="stat reveal"><div class="stat__num text-grad"><span data-count="50000" data-suffix="+">0</span></div><div class="stat__label">Active learners</div></div>
+          <div class="stat reveal" data-delay="1"><div class="stat__num text-grad"><span data-count="320" data-suffix="+">0</span></div><div class="stat__label">Expert-led courses</div></div>
+          <div class="stat reveal" data-delay="2"><div class="stat__num text-grad"><span data-count="98" data-suffix="%">0</span></div><div class="stat__label">Completion rate</div></div>
+          <div class="stat reveal" data-delay="3"><div class="stat__num text-grad"><span data-count="4.9">0</span></div><div class="stat__label">Average rating</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Why Padhai Vala</span>
+          <h2 class="h-lg mt-1">Everything you need to <span class="text-grad">go from zero to hired</span></h2>
+          <p class="lead">We obsess over outcomes, not just video views. Every course is built around real projects and mentorship.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card feature reveal">
+            <div class="feature__icon tint-indigo">🎯</div>
+            <h3>Project-based learning</h3>
+            <p>Build real, portfolio-worthy projects from day one. Learn by doing, not just watching lectures.</p>
+          </article>
+          <article class="card feature reveal" data-delay="1">
+            <div class="feature__icon tint-cyan">👩‍🏫</div>
+            <h3>Mentorship that matters</h3>
+            <p>Get unstuck fast with 1:1 mentor sessions and an active community of peers and instructors.</p>
+          </article>
+          <article class="card feature reveal" data-delay="2">
+            <div class="feature__icon tint-pink">📜</div>
+            <h3>Recognised certificates</h3>
+            <p>Earn shareable certificates that prove your skills to employers and boost your LinkedIn profile.</p>
+          </article>
+          <article class="card feature reveal">
+            <div class="feature__icon tint-amber">⏱️</div>
+            <h3>Learn at your pace</h3>
+            <p>Lifetime access, bite-sized lessons, and offline downloads. Study whenever life allows.</p>
+          </article>
+          <article class="card feature reveal" data-delay="1">
+            <div class="feature__icon tint-green">💼</div>
+            <h3>Career support</h3>
+            <p>Resume reviews, mock interviews, and a hiring network that connects you to real opportunities.</p>
+          </article>
+          <article class="card feature reveal" data-delay="2">
+            <div class="feature__icon tint-violet">🤖</div>
+            <h3>AI study assistant</h3>
+            <p>A built-in AI tutor answers your questions instantly and adapts to how you learn best.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section section--soft" id="how">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">How it works</span>
+          <h2 class="h-lg mt-1">Your journey in <span class="text-grad">four simple steps</span></h2>
+        </div>
+        <div class="grid grid-4">
+          <div class="card center reveal">
+            <div class="feature__icon tint-indigo" style="margin-inline:auto">1</div>
+            <h3>Choose a path</h3>
+            <p class="muted">Pick a career track or a single skill — from UX to data science.</p>
+          </div>
+          <div class="card center reveal" data-delay="1">
+            <div class="feature__icon tint-cyan" style="margin-inline:auto">2</div>
+            <h3>Learn by building</h3>
+            <p class="muted">Follow guided projects with hands-on labs and instant feedback.</p>
+          </div>
+          <div class="card center reveal" data-delay="2">
+            <div class="feature__icon tint-pink" style="margin-inline:auto">3</div>
+            <h3>Get mentored</h3>
+            <p class="muted">Join live sessions and ask mentors anything along the way.</p>
+          </div>
+          <div class="card center reveal" data-delay="3">
+            <div class="feature__icon tint-green" style="margin-inline:auto">4</div>
+            <h3>Get certified & hired</h3>
+            <p class="muted">Earn your certificate and tap into our hiring partner network.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POPULAR COURSES ============ -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Popular courses</span>
+          <h2 class="h-lg mt-1">Start learning <span class="text-grad">today</span></h2>
+          <p class="lead">Hand-picked, top-rated courses our community loves most.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card course-card reveal">
+            <div class="course-card__media" style="background:linear-gradient(135deg,#16a34a,#4ade80)">🎨
+              <span class="course-card__tag">Design</span><span class="course-card__lvl">Beginner</span>
+            </div>
+            <div class="course-card__body">
+              <h3>UI/UX Design Fundamentals</h3>
+              <p>Master design thinking, Figma, and build a portfolio that lands interviews.</p>
+              <div class="course-card__meta">
+                <span>⏱️ 28 hrs</span><span>📚 14 modules</span><span>⭐ 4.9</span>
+              </div>
+              <div class="course-card__foot">
+                <div class="price">₹2,499 <s>₹6,999</s></div>
+                <a href="courses.html" class="btn btn-ghost">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card course-card reveal" data-delay="1">
+            <div class="course-card__media" style="background:linear-gradient(135deg,#0d9488,#22c55e)">💻
+              <span class="course-card__tag">Development</span><span class="course-card__lvl">Intermediate</span>
+            </div>
+            <div class="course-card__body">
+              <h3>Full-Stack Web Development</h3>
+              <p>Go from HTML to deploying full-stack apps with React, Node, and databases.</p>
+              <div class="course-card__meta">
+                <span>⏱️ 62 hrs</span><span>📚 32 modules</span><span>⭐ 4.8</span>
+              </div>
+              <div class="course-card__foot">
+                <div class="price">₹3,999 <s>₹9,999</s></div>
+                <a href="courses.html" class="btn btn-ghost">Enroll</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card course-card reveal" data-delay="2">
+            <div class="course-card__media" style="background:linear-gradient(135deg,#65a30d,#a3e635)">📊
+              <span class="course-card__tag">Data</span><span class="course-card__lvl">All levels</span>
+            </div>
+            <div class="course-card__body">
+              <h3>Data Analytics with Python</h3>
+              <p>Turn raw data into insights with pandas, SQL, and stunning visualisations.</p>
+              <div class="course-card__meta">
+                <span>⏱️ 40 hrs</span><span>📚 22 modules</span><span>⭐ 4.9</span>
+              </div>
+              <div class="course-card__foot">
+                <div class="price">₹3,499 <s>₹8,499</s></div>
+                <a href="courses.html" class="btn btn-ghost">Enroll</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="center mt-2 reveal">
+          <a href="courses.html" class="btn btn-primary btn-lg">Browse all 320+ courses
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INSTRUCTORS ============ -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Meet your mentors</span>
+          <h2 class="h-lg mt-1">Learn from people who <span class="text-grad">build the future</span></h2>
+        </div>
+        <div class="grid grid-4">
+          <article class="card tutor reveal">
+            <div class="tutor__avatar" style="background:linear-gradient(135deg,#16a34a,#4ade80)">AR</div>
+            <h3>Aarav Rao</h3><div class="role">Lead Product Designer · ex-Figma</div>
+            <p class="muted" style="font-size:.9rem; margin-top:.5rem">Teaches design systems & UX research.</p>
+            <div class="socials"><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="Twitter">𝕏</a></div>
+          </article>
+          <article class="card tutor reveal" data-delay="1">
+            <div class="tutor__avatar" style="background:linear-gradient(135deg,#0d9488,#22c55e)">MK</div>
+            <h3>Meera Kapoor</h3><div class="role">Staff Engineer · ex-Stripe</div>
+            <p class="muted" style="font-size:.9rem; margin-top:.5rem">Full-stack & system design expert.</p>
+            <div class="socials"><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="Twitter">𝕏</a></div>
+          </article>
+          <article class="card tutor reveal" data-delay="2">
+            <div class="tutor__avatar" style="background:linear-gradient(135deg,#65a30d,#a3e635)">JD</div>
+            <h3>Jaya Desai</h3><div class="role">Data Scientist · ex-Spotify</div>
+            <p class="muted" style="font-size:.9rem; margin-top:.5rem">ML, analytics & data storytelling.</p>
+            <div class="socials"><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="Twitter">𝕏</a></div>
+          </article>
+          <article class="card tutor reveal" data-delay="3">
+            <div class="tutor__avatar" style="background:linear-gradient(135deg,#16a34a,#5eead4)">SV</div>
+            <h3>Sahil Verma</h3><div class="role">Growth Lead · ex-Airbnb</div>
+            <p class="muted" style="font-size:.9rem; margin-top:.5rem">Product marketing & analytics.</p>
+            <div class="socials"><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="Twitter">𝕏</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Loved by learners</span>
+          <h2 class="h-lg mt-1">Don't take our word for it</h2>
+        </div>
+        <div class="testi-wrap reveal">
+          <div class="testi-track">
+            <blockquote class="testi">
+              <div class="stars">★★★★★</div>
+              <p>"Padhai Vala completely changed my career. I went from a non-tech background to landing a junior developer role in 7 months. The projects and mentor support made all the difference."</p>
+              <div class="testi__person"><span class="av">RS</span><div style="text-align:left"><b>Riya Sharma</b><small>Frontend Developer @ Razorpay</small></div></div>
+            </blockquote>
+            <blockquote class="testi">
+              <div class="stars">★★★★★</div>
+              <p>"The UX course was worth 10x the price. Real critiques, real projects, and a community that actually helps. My portfolio finally looks professional."</p>
+              <div class="testi__person"><span class="av">AK</span><div style="text-align:left"><b>Arjun Khanna</b><small>Product Designer @ Swiggy</small></div></div>
+            </blockquote>
+            <blockquote class="testi">
+              <div class="stars">★★★★★</div>
+              <p>"I loved how flexible it was. I studied data analytics after work hours and got promoted within a year. The AI tutor is genuinely helpful at midnight!"</p>
+              <div class="testi__person"><span class="av">NP</span><div style="text-align:left"><b>Neha Patel</b><small>Data Analyst @ Zomato</small></div></div>
+            </blockquote>
+          </div>
+          <div class="flex jc-center gap ai-center mt-2">
+            <button class="icon-btn" data-testi-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <div class="testi-dots"></div>
+            <button class="icon-btn" data-testi-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Ready to invest in your future?</h2>
+          <p>Join 50,000+ learners building skills that open doors. Start free — no credit card required.</p>
+          <div class="flex jc-center gap wrap">
+            <a href="courses.html" class="btn btn-light btn-lg">Start learning free</a>
+            <a href="contact.html" class="btn btn-light btn-lg">Talk to an advisor</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a href="index.html" class="brand"><span class="brand__mark">P</span> Padhai<span class="text-grad">Vala</span></a>
+          <p>Practical, project-based online education that helps you learn skills that actually matter — and put them to work.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Instagram">◎</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div>
+          <h4>Learn</h4>
+          <a href="courses.html">All courses</a><br>
+          <a href="courses.html">Career tracks</a><br>
+          <a href="courses.html">Free lessons</a><br>
+          <a href="courses.html">Certificates</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="about.html">About us</a><br>
+          <a href="about.html">Our mentors</a><br>
+          <a href="contact.html">Contact</a><br>
+          <a href="contact.html">Careers</a>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <a href="contact.html">Help center</a><br>
+          <a href="contact.html">FAQ</a><br>
+          <a href="#">Privacy policy</a><br>
+          <a href="#">Terms of service</a>
+        </div>
+      </div>
+      <div class="footer__bar">
+        <span>© <span data-year>2026</span> Padhai Vala. Built as an AI website-generation demo.</span>
+        <span>Made with 💜 for learners everywhere.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
